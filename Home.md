@@ -1,1 +1,3 @@
-Welcome to the copyright_notice wiki!
+# Copyright Notice
+
+A tokenized block to display the copyright notice.
